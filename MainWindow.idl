@@ -1,0 +1,21 @@
+namespace App1
+{
+    [default_interface]
+    runtimeclass MusicItem
+    {
+        MusicItem(String title, String artist, String album, String duration, String filePath);
+
+        String Title;
+        String Artist;
+        String Album;
+        String Duration;
+        String FilePath;
+    }
+
+    [default_interface]
+    runtimeclass MainWindow : Microsoft.UI.Xaml.Window
+    {
+        MainWindow();
+        Windows.Foundation.Collections.IObservableVector<MusicItem> MusicItems{ get; };
+    }
+}
